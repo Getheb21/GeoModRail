@@ -11,8 +11,8 @@
   "deploy": {
     "startCommand": "node server.js",
     "healthcheckPath": "/health",
-    "healthcheckTimeout": 10,
-    "healthcheckInterval": 30,
+    "healthcheckTimeout": 30,
+    "healthcheckInterval": 45,
     "restartPolicyType": "ON_FAILURE",
     "numReplicas": 1,
     "sleepApplication": false
