@@ -1,0 +1,16 @@
+{
+  "name": "vpn-config-manager-railway",
+  "version": "1.0.0",
+  "description": "VPN Config Manager Node.js Gateway for Railway",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.14.2",
+    "node-fetch": "^2.7.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
